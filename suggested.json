@@ -16,6 +16,14 @@
     "hero_id": "Alucard"
   },
   {
+    "hero_name": "Lesley",
+    "skin_name": "Angelic Agent",
+    "image": "https://github.com/lazarusph/Img/raw/refs/heads/main/FB_IMG_1796053532447.jpg",
+    "head": "https://akmweb.youngjoygame.com/web/svnres/img/mlbb/homepage/100_08770893183018333f54a98e63c41ee3.png",
+    "script": "https://github.com/zetsuya05/nov29/raw/main/Leslie_def_legend.zip",
+    "hero_id": "Lesley"
+  },
+  {
     "hero_name": "Kagura",
     "skin_name": "Feast of Eternity",
     "image": "https://raw.githubusercontent.com/missnapokita/bisaya/main/sauce/img/oct26/HOjSZTwaMAA5-lO.jpg",
